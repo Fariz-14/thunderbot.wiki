@@ -14,7 +14,7 @@ Welcome to the thunderbot wiki!
 
 
 
-            🇮🇳⃞ 𝑭𝑨𝑹𝑰𝒁 ⸙☻🜲⁩⁩
+            https://github.com/Fariz-14/thunderbot
 
 
 
@@ -25,4 +25,4 @@ Welcome to the thunderbot wiki!
 
 
 
-https://github.com/Fariz-14/thunderbot
+🇮🇳⃞ 𝑭𝑨𝑹𝑰𝒁 ⸙☻🜲⁩⁩
